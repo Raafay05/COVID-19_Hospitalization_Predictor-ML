@@ -32,6 +32,12 @@ Below is a link to the dataset used for this project.
 | 18 | death_yn | Whether the patient died from the illness | string |
 | 19 | underlying_conditions_yn | Whether underlying medical conditions were reported | string |
 
+The target variable is `hosp_yn`.
+
+Binary Classification:
+* Class 0 means not hospitalized (No)
+* Class 1 means hospitalized (Yes)
+
 ## Testing Files
 
 Include information about the dataset and explanations, etc. Maybe how files are grouped, design decisions, etc.
