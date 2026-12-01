@@ -221,3 +221,36 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# COVID-19 ML Project
+# ==========================================
+
+# Original CDC dataset
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated datasets (1M, 5M, 10M, etc.)
+data/processed/*
+!data/processed/.gitkeep
+
+# Training logs and dump files
+logs/*
+!logs/.gitkeep
+
+# Trained ML models
+saved_models/*
+!saved_models/.gitkeep
+
+# Serialized model files
+*.joblib
+*.pkl
+*.pickle
+
+# Additional environment secrets
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
