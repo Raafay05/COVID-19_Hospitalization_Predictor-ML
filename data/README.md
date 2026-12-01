@@ -10,7 +10,9 @@ Below is a link to the dataset used for this project.
 
 ## Features
 
-Describe each feature briefly, other information that I find during preprocessing, etc.
+| # | Variable | Description | Data Type |
+|---|   ---    |     ---     |    ---    |
+| 1 | case_month | Month the case was recorded | string |
 
 ## Testing Files
 
