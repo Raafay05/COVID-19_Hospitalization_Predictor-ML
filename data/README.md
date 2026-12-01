@@ -10,7 +10,7 @@ Below is a link to the dataset used for this project.
 
 ## Features
 
-| # | Variable | Description | Data Type |
+| *#* | Variable | Description | Data Type |
 |---|   ---    |     ---     |    ---    |
 | 1 | case_month | Month the case was recorded | string |
 
