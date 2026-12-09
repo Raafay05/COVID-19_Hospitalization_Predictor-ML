@@ -242,6 +242,10 @@ logs/*
 saved_models/*
 !saved_models/.gitkeep
 
+# Generated logs
+/logs/*
+!/logs/.gitkeep
+
 # Serialized model files
 *.joblib
 *.pkl
